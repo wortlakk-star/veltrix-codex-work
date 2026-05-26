@@ -1,0 +1,1091 @@
+{
+  "https://veltrixholding.com/": {
+    "url": "https://veltrixholding.com/",
+    "status": 200,
+    "elapsed_ms": 2230,
+    "final_url": "https://veltrixholding.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 65785,
+    "error": ""
+  },
+  "https://veltrixholding.com/about-us/": {
+    "url": "https://veltrixholding.com/about-us/",
+    "status": 200,
+    "elapsed_ms": 1980,
+    "final_url": "https://veltrixholding.com/about-us/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 38712,
+    "error": ""
+  },
+  "https://veltrixholding.com/brand/royal-kinzy/": {
+    "url": "https://veltrixholding.com/brand/royal-kinzy/",
+    "status": 200,
+    "elapsed_ms": 2464,
+    "final_url": "https://veltrixholding.com/brand/royal-kinzy/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 111835,
+    "error": ""
+  },
+  "https://veltrixholding.com/cart/": {
+    "url": "https://veltrixholding.com/cart/",
+    "status": 200,
+    "elapsed_ms": 3054,
+    "final_url": "https://veltrixholding.com/cart/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 178377,
+    "error": ""
+  },
+  "https://veltrixholding.com/category/blog/": {
+    "url": "https://veltrixholding.com/category/blog/",
+    "status": 200,
+    "elapsed_ms": 2227,
+    "final_url": "https://veltrixholding.com/category/blog/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 36098,
+    "error": ""
+  },
+  "https://veltrixholding.com/checkout/": {
+    "url": "https://veltrixholding.com/checkout/",
+    "status": 200,
+    "elapsed_ms": 2802,
+    "final_url": "https://veltrixholding.com/checkout/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 92927,
+    "error": ""
+  },
+  "https://veltrixholding.com/contact-us/": {
+    "url": "https://veltrixholding.com/contact-us/",
+    "status": 200,
+    "elapsed_ms": 2105,
+    "final_url": "https://veltrixholding.com/contact-us/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 42296,
+    "error": ""
+  },
+  "https://veltrixholding.com/customer-directory/": {
+    "url": "https://veltrixholding.com/customer-directory/",
+    "status": 200,
+    "elapsed_ms": 3714,
+    "final_url": "https://veltrixholding.com/my-account/?redirect_to=https%3A%2F%2Fveltrixholding.com%2Fcustomer-directory%2F",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 43524,
+    "error": ""
+  },
+  "https://veltrixholding.com/faq/": {
+    "url": "https://veltrixholding.com/faq/",
+    "status": 200,
+    "elapsed_ms": 2076,
+    "final_url": "https://veltrixholding.com/faq/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 38106,
+    "error": ""
+  },
+  "https://veltrixholding.com/hello-world/": {
+    "url": "https://veltrixholding.com/hello-world/",
+    "status": 200,
+    "elapsed_ms": 2069,
+    "final_url": "https://veltrixholding.com/hello-world/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 36094,
+    "error": ""
+  },
+  "https://veltrixholding.com/my-account/": {
+    "url": "https://veltrixholding.com/my-account/",
+    "status": 200,
+    "elapsed_ms": 2316,
+    "final_url": "https://veltrixholding.com/my-account/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 43154,
+    "error": ""
+  },
+  "https://veltrixholding.com/privacy-policy/": {
+    "url": "https://veltrixholding.com/privacy-policy/",
+    "status": 200,
+    "elapsed_ms": 2244,
+    "final_url": "https://veltrixholding.com/privacy-policy/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 40186,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/atelier/": {
+    "url": "https://veltrixholding.com/product-category/collections/atelier/",
+    "status": 200,
+    "elapsed_ms": 2477,
+    "final_url": "https://veltrixholding.com/product-category/collections/atelier/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60310,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/deco-collections/": {
+    "url": "https://veltrixholding.com/product-category/collections/deco-collections/",
+    "status": 200,
+    "elapsed_ms": 2302,
+    "final_url": "https://veltrixholding.com/product-category/collections/deco-collections/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60537,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/echelon/": {
+    "url": "https://veltrixholding.com/product-category/collections/echelon/",
+    "status": 200,
+    "elapsed_ms": 2300,
+    "final_url": "https://veltrixholding.com/product-category/collections/echelon/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60715,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/mariner/": {
+    "url": "https://veltrixholding.com/product-category/collections/mariner/",
+    "status": 200,
+    "elapsed_ms": 2424,
+    "final_url": "https://veltrixholding.com/product-category/collections/mariner/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60494,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/minima/": {
+    "url": "https://veltrixholding.com/product-category/collections/minima/",
+    "status": 200,
+    "elapsed_ms": 2165,
+    "final_url": "https://veltrixholding.com/product-category/collections/minima/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60848,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/nomad/": {
+    "url": "https://veltrixholding.com/product-category/collections/nomad/",
+    "status": 200,
+    "elapsed_ms": 2159,
+    "final_url": "https://veltrixholding.com/product-category/collections/nomad/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60649,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/tempo/": {
+    "url": "https://veltrixholding.com/product-category/collections/tempo/",
+    "status": 200,
+    "elapsed_ms": 2159,
+    "final_url": "https://veltrixholding.com/product-category/collections/tempo/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60466,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/tonneau-collections/": {
+    "url": "https://veltrixholding.com/product-category/collections/tonneau-collections/",
+    "status": 200,
+    "elapsed_ms": 2194,
+    "final_url": "https://veltrixholding.com/product-category/collections/tonneau-collections/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60811,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/collections/vault/": {
+    "url": "https://veltrixholding.com/product-category/collections/vault/",
+    "status": 200,
+    "elapsed_ms": 2099,
+    "final_url": "https://veltrixholding.com/product-category/collections/vault/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60312,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/analog/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/analog/",
+    "status": 200,
+    "elapsed_ms": 2327,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/analog/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60286,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/chronograph/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/chronograph/",
+    "status": 200,
+    "elapsed_ms": 2282,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/chronograph/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60547,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/field/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/field/",
+    "status": 200,
+    "elapsed_ms": 2216,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/field/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60639,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/integrated/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/integrated/",
+    "status": 200,
+    "elapsed_ms": 2174,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/integrated/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60751,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/minimalist-watch-type/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/minimalist-watch-type/",
+    "status": 200,
+    "elapsed_ms": 2217,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/minimalist-watch-type/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 61023,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/open-heart/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/open-heart/",
+    "status": 200,
+    "elapsed_ms": 2217,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/open-heart/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 52108,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/skeleton/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/skeleton/",
+    "status": 200,
+    "elapsed_ms": 2221,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/skeleton/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 52058,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/sport/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/sport/",
+    "status": 200,
+    "elapsed_ms": 2227,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/sport/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60455,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/square/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/square/",
+    "status": 200,
+    "elapsed_ms": 2297,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/square/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60438,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watch-type/tonneau/": {
+    "url": "https://veltrixholding.com/product-category/watch-type/tonneau/",
+    "status": 200,
+    "elapsed_ms": 2278,
+    "final_url": "https://veltrixholding.com/product-category/watch-type/tonneau/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60669,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watches/men/": {
+    "url": "https://veltrixholding.com/product-category/watches/men/",
+    "status": 200,
+    "elapsed_ms": 2388,
+    "final_url": "https://veltrixholding.com/product-category/watches/men/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 94242,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watches/unisex/": {
+    "url": "https://veltrixholding.com/product-category/watches/unisex/",
+    "status": 200,
+    "elapsed_ms": 2637,
+    "final_url": "https://veltrixholding.com/product-category/watches/unisex/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 111256,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-category/watches/women/": {
+    "url": "https://veltrixholding.com/product-category/watches/women/",
+    "status": 200,
+    "elapsed_ms": 2533,
+    "final_url": "https://veltrixholding.com/product-category/watches/women/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 77818,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/16/": {
+    "url": "https://veltrixholding.com/product-tag/16/",
+    "status": 200,
+    "elapsed_ms": 2542,
+    "final_url": "https://veltrixholding.com/product-tag/16/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 111542,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/analog/": {
+    "url": "https://veltrixholding.com/product-tag/analog/",
+    "status": 200,
+    "elapsed_ms": 2341,
+    "final_url": "https://veltrixholding.com/product-tag/analog/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60790,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/atelier/": {
+    "url": "https://veltrixholding.com/product-tag/atelier/",
+    "status": 200,
+    "elapsed_ms": 2340,
+    "final_url": "https://veltrixholding.com/product-tag/atelier/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60803,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/bracelet-watch/": {
+    "url": "https://veltrixholding.com/product-tag/bracelet-watch/",
+    "status": 200,
+    "elapsed_ms": 2406,
+    "final_url": "https://veltrixholding.com/product-tag/bracelet-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 91874,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/canvas-watch/": {
+    "url": "https://veltrixholding.com/product-tag/canvas-watch/",
+    "status": 200,
+    "elapsed_ms": 2223,
+    "final_url": "https://veltrixholding.com/product-tag/canvas-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 52675,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/chronograph/": {
+    "url": "https://veltrixholding.com/product-tag/chronograph/",
+    "status": 200,
+    "elapsed_ms": 2239,
+    "final_url": "https://veltrixholding.com/product-tag/chronograph/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 61041,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/deco/": {
+    "url": "https://veltrixholding.com/product-tag/deco/",
+    "status": 200,
+    "elapsed_ms": 2225,
+    "final_url": "https://veltrixholding.com/product-tag/deco/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60916,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/dress-watch/": {
+    "url": "https://veltrixholding.com/product-tag/dress-watch/",
+    "status": 200,
+    "elapsed_ms": 2150,
+    "final_url": "https://veltrixholding.com/product-tag/dress-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 49921,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/echelon/": {
+    "url": "https://veltrixholding.com/product-tag/echelon/",
+    "status": 200,
+    "elapsed_ms": 2393,
+    "final_url": "https://veltrixholding.com/product-tag/echelon/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 61208,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/field/": {
+    "url": "https://veltrixholding.com/product-tag/field/",
+    "status": 200,
+    "elapsed_ms": 2329,
+    "final_url": "https://veltrixholding.com/product-tag/field/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60893,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/integrated/": {
+    "url": "https://veltrixholding.com/product-tag/integrated/",
+    "status": 200,
+    "elapsed_ms": 2295,
+    "final_url": "https://veltrixholding.com/product-tag/integrated/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 61247,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/mariner/": {
+    "url": "https://veltrixholding.com/product-tag/mariner/",
+    "status": 200,
+    "elapsed_ms": 2265,
+    "final_url": "https://veltrixholding.com/product-tag/mariner/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60987,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/mesh-watch/": {
+    "url": "https://veltrixholding.com/product-tag/mesh-watch/",
+    "status": 200,
+    "elapsed_ms": 2336,
+    "final_url": "https://veltrixholding.com/product-tag/mesh-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 61082,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/minima/": {
+    "url": "https://veltrixholding.com/product-tag/minima/",
+    "status": 200,
+    "elapsed_ms": 2329,
+    "final_url": "https://veltrixholding.com/product-tag/minima/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 61087,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/minimalist/": {
+    "url": "https://veltrixholding.com/product-tag/minimalist/",
+    "status": 200,
+    "elapsed_ms": 2238,
+    "final_url": "https://veltrixholding.com/product-tag/minimalist/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 61139,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/nam-nu/": {
+    "url": "https://veltrixholding.com/product-tag/nam-nu/",
+    "status": 200,
+    "elapsed_ms": 2521,
+    "final_url": "https://veltrixholding.com/product-tag/nam-nu/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 102832,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/nam/": {
+    "url": "https://veltrixholding.com/product-tag/nam/",
+    "status": 200,
+    "elapsed_ms": 2637,
+    "final_url": "https://veltrixholding.com/product-tag/nam/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 111332,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/nomad/": {
+    "url": "https://veltrixholding.com/product-tag/nomad/",
+    "status": 200,
+    "elapsed_ms": 2220,
+    "final_url": "https://veltrixholding.com/product-tag/nomad/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60893,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/nu/": {
+    "url": "https://veltrixholding.com/product-tag/nu/",
+    "status": 200,
+    "elapsed_ms": 2171,
+    "final_url": "https://veltrixholding.com/product-tag/nu/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 55315,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/nylon-watch/": {
+    "url": "https://veltrixholding.com/product-tag/nylon-watch/",
+    "status": 200,
+    "elapsed_ms": 2097,
+    "final_url": "https://veltrixholding.com/product-tag/nylon-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 49889,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/open-heart/": {
+    "url": "https://veltrixholding.com/product-tag/open-heart/",
+    "status": 200,
+    "elapsed_ms": 2151,
+    "final_url": "https://veltrixholding.com/product-tag/open-heart/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 52620,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/rubber-watch/": {
+    "url": "https://veltrixholding.com/product-tag/rubber-watch/",
+    "status": 200,
+    "elapsed_ms": 2147,
+    "final_url": "https://veltrixholding.com/product-tag/rubber-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 55470,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/silicone-watch/": {
+    "url": "https://veltrixholding.com/product-tag/silicone-watch/",
+    "status": 200,
+    "elapsed_ms": 2082,
+    "final_url": "https://veltrixholding.com/product-tag/silicone-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 47195,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/skeleton/": {
+    "url": "https://veltrixholding.com/product-tag/skeleton/",
+    "status": 200,
+    "elapsed_ms": 2139,
+    "final_url": "https://veltrixholding.com/product-tag/skeleton/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 52574,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/sport/": {
+    "url": "https://veltrixholding.com/product-tag/sport/",
+    "status": 200,
+    "elapsed_ms": 2222,
+    "final_url": "https://veltrixholding.com/product-tag/sport/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60961,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/square/": {
+    "url": "https://veltrixholding.com/product-tag/square/",
+    "status": 200,
+    "elapsed_ms": 2261,
+    "final_url": "https://veltrixholding.com/product-tag/square/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60942,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/tempo/": {
+    "url": "https://veltrixholding.com/product-tag/tempo/",
+    "status": 200,
+    "elapsed_ms": 2162,
+    "final_url": "https://veltrixholding.com/product-tag/tempo/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60963,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/tonneau/": {
+    "url": "https://veltrixholding.com/product-tag/tonneau/",
+    "status": 200,
+    "elapsed_ms": 2095,
+    "final_url": "https://veltrixholding.com/product-tag/tonneau/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60895,
+    "error": ""
+  },
+  "https://veltrixholding.com/product-tag/vault/": {
+    "url": "https://veltrixholding.com/product-tag/vault/",
+    "status": 200,
+    "elapsed_ms": 2116,
+    "final_url": "https://veltrixholding.com/product-tag/vault/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 60825,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-atelier-32mm-rose-pearl-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-atelier-32mm-rose-pearl-watch/",
+    "status": 200,
+    "elapsed_ms": 2464,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-atelier-32mm-rose-pearl-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107462,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-atelier-34mm-cream-gold-pearl-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-atelier-34mm-cream-gold-pearl-watch/",
+    "status": 200,
+    "elapsed_ms": 2511,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-atelier-34mm-cream-gold-pearl-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107859,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-atelier-34mm-opal-mesh-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-atelier-34mm-opal-mesh-watch/",
+    "status": 200,
+    "elapsed_ms": 2516,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-atelier-34mm-opal-mesh-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107369,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-atelier-39mm-onyx-stone-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-atelier-39mm-onyx-stone-watch/",
+    "status": 200,
+    "elapsed_ms": 2563,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-atelier-39mm-onyx-stone-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107336,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-atelier-40mm-green-marble-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-atelier-40mm-green-marble-watch/",
+    "status": 200,
+    "elapsed_ms": 2590,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-atelier-40mm-green-marble-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107369,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-atelier-40mm-lapis-blue-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-atelier-40mm-lapis-blue-watch/",
+    "status": 200,
+    "elapsed_ms": 2570,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-atelier-40mm-lapis-blue-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107261,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-deco-30mm-cream-rose-square-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-deco-30mm-cream-rose-square-watch/",
+    "status": 200,
+    "elapsed_ms": 2571,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-deco-30mm-cream-rose-square-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107608,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-deco-30mm-pearl-mesh-square-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-deco-30mm-pearl-mesh-square-watch/",
+    "status": 200,
+    "elapsed_ms": 2525,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-deco-30mm-pearl-mesh-square-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107510,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-deco-32mm-burgundy-leather-square-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-deco-32mm-burgundy-leather-square-watch/",
+    "status": 200,
+    "elapsed_ms": 2476,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-deco-32mm-burgundy-leather-square-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107875,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-deco-32mm-emerald-silver-square-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-deco-32mm-emerald-silver-square-watch/",
+    "status": 200,
+    "elapsed_ms": 2459,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-deco-32mm-emerald-silver-square-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107893,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-deco-32mm-onyx-gold-square-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-deco-32mm-onyx-gold-square-watch/",
+    "status": 200,
+    "elapsed_ms": 2529,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-deco-32mm-onyx-gold-square-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107681,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-deco-34mm-navy-steel-square-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-deco-34mm-navy-steel-square-watch/",
+    "status": 200,
+    "elapsed_ms": 2522,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-deco-34mm-navy-steel-square-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107673,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-echelon-38mm-champagne-gold-integrated-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-echelon-38mm-champagne-gold-integrated-watch/",
+    "status": 200,
+    "elapsed_ms": 2521,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-echelon-38mm-champagne-gold-integrated-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108226,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-echelon-39mm-white-two-tone-integrated-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-echelon-39mm-white-two-tone-integrated-watch/",
+    "status": 200,
+    "elapsed_ms": 2605,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-echelon-39mm-white-two-tone-integrated-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108211,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-black-integrated-bracelet-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-black-integrated-bracelet-watch/",
+    "status": 200,
+    "elapsed_ms": 2469,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-black-integrated-bracelet-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108222,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-blue-integrated-bracelet-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-blue-integrated-bracelet-watch/",
+    "status": 200,
+    "elapsed_ms": 2502,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-blue-integrated-bracelet-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108096,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-graphite-integrated-bracelet-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-graphite-integrated-bracelet-watch/",
+    "status": 200,
+    "elapsed_ms": 2474,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-graphite-integrated-bracelet-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108490,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-green-integrated-bracelet-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-green-integrated-bracelet-watch/",
+    "status": 200,
+    "elapsed_ms": 2470,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-echelon-40mm-green-integrated-bracelet-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108154,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-mariner-40mm-white-navy-sport-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-mariner-40mm-white-navy-sport-watch/",
+    "status": 200,
+    "elapsed_ms": 2512,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-mariner-40mm-white-navy-sport-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107887,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-mariner-41mm-green-steel-sport-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-mariner-41mm-green-steel-sport-watch/",
+    "status": 200,
+    "elapsed_ms": 2402,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-mariner-41mm-green-steel-sport-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107768,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-black-rubber-sport-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-black-rubber-sport-watch/",
+    "status": 200,
+    "elapsed_ms": 2520,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-black-rubber-sport-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107820,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-gray-steel-sport-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-gray-steel-sport-watch/",
+    "status": 200,
+    "elapsed_ms": 2514,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-gray-steel-sport-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107791,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-ocean-rubber-sport-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-ocean-rubber-sport-watch/",
+    "status": 200,
+    "elapsed_ms": 2570,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-ocean-rubber-sport-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107889,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-orange-silicone-sport-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-orange-silicone-sport-watch/",
+    "status": 200,
+    "elapsed_ms": 2518,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-mariner-42mm-orange-silicone-sport-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108058,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-minima-34mm-blush-rose-minimalist-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-minima-34mm-blush-rose-minimalist-watch/",
+    "status": 200,
+    "elapsed_ms": 2510,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-minima-34mm-blush-rose-minimalist-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107793,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-minima-39mm-ivory-brown-minimalist-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-minima-39mm-ivory-brown-minimalist-watch/",
+    "status": 200,
+    "elapsed_ms": 2755,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-minima-39mm-ivory-brown-minimalist-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107868,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-minima-39mm-matte-black-mesh-minimalist-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-minima-39mm-matte-black-mesh-minimalist-watch/",
+    "status": 200,
+    "elapsed_ms": 2461,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-minima-39mm-matte-black-mesh-minimalist-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108101,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-minima-40mm-charcoal-mesh-minimalist-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-minima-40mm-charcoal-mesh-minimalist-watch/",
+    "status": 200,
+    "elapsed_ms": 2516,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-minima-40mm-charcoal-mesh-minimalist-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107833,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-minima-40mm-ice-steel-minimalist-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-minima-40mm-ice-steel-minimalist-watch/",
+    "status": 200,
+    "elapsed_ms": 2520,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-minima-40mm-ice-steel-minimalist-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107698,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-minima-40mm-sand-leather-minimalist-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-minima-40mm-sand-leather-minimalist-watch/",
+    "status": 200,
+    "elapsed_ms": 2512,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-minima-40mm-sand-leather-minimalist-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107813,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-nomad-38mm-cream-canvas-field-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-nomad-38mm-cream-canvas-field-watch/",
+    "status": 200,
+    "elapsed_ms": 2501,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-nomad-38mm-cream-canvas-field-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107688,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-nomad-40mm-olive-canvas-field-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-nomad-40mm-olive-canvas-field-watch/",
+    "status": 200,
+    "elapsed_ms": 2458,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-nomad-40mm-olive-canvas-field-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107800,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-nomad-40mm-slate-nylon-field-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-nomad-40mm-slate-nylon-field-watch/",
+    "status": 200,
+    "elapsed_ms": 2437,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-nomad-40mm-slate-nylon-field-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107644,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-nomad-41mm-sand-nylon-field-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-nomad-41mm-sand-nylon-field-watch/",
+    "status": 200,
+    "elapsed_ms": 2506,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-nomad-41mm-sand-nylon-field-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107505,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-nomad-42mm-black-rubber-field-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-nomad-42mm-black-rubber-field-watch/",
+    "status": 200,
+    "elapsed_ms": 2671,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-nomad-42mm-black-rubber-field-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107638,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-nomad-42mm-blue-canvas-field-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-nomad-42mm-blue-canvas-field-watch/",
+    "status": 200,
+    "elapsed_ms": 2447,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-nomad-42mm-blue-canvas-field-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107608,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-blue-steel-chronograph-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-blue-steel-chronograph-watch/",
+    "status": 200,
+    "elapsed_ms": 2624,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-blue-steel-chronograph-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108132,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-graphite-mesh-chronograph-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-graphite-mesh-chronograph-watch/",
+    "status": 200,
+    "elapsed_ms": 2617,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-graphite-mesh-chronograph-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108141,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-ivory-black-chronograph-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-ivory-black-chronograph-watch/",
+    "status": 200,
+    "elapsed_ms": 2497,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-ivory-black-chronograph-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107959,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-panda-black-chronograph-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-panda-black-chronograph-watch/",
+    "status": 200,
+    "elapsed_ms": 2498,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tempo-42mm-panda-black-chronograph-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107794,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tempo-44mm-burgundy-leather-chronograph-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tempo-44mm-burgundy-leather-chronograph-watch/",
+    "status": 200,
+    "elapsed_ms": 2388,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tempo-44mm-burgundy-leather-chronograph-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 108102,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tempo-44mm-green-tan-chronograph-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tempo-44mm-green-tan-chronograph-watch/",
+    "status": 200,
+    "elapsed_ms": 2517,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tempo-44mm-green-tan-chronograph-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107774,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tonneau-36mm-rose-pearl-tonneau-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tonneau-36mm-rose-pearl-tonneau-watch/",
+    "status": 200,
+    "elapsed_ms": 2491,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tonneau-36mm-rose-pearl-tonneau-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107738,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tonneau-38mm-copper-brown-tonneau-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tonneau-38mm-copper-brown-tonneau-watch/",
+    "status": 200,
+    "elapsed_ms": 2566,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tonneau-38mm-copper-brown-tonneau-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107777,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tonneau-38mm-cream-brown-tonneau-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tonneau-38mm-cream-brown-tonneau-watch/",
+    "status": 200,
+    "elapsed_ms": 2492,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tonneau-38mm-cream-brown-tonneau-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107664,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tonneau-39mm-blue-mesh-tonneau-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tonneau-39mm-blue-mesh-tonneau-watch/",
+    "status": 200,
+    "elapsed_ms": 2329,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tonneau-39mm-blue-mesh-tonneau-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107648,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tonneau-40mm-black-steel-tonneau-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tonneau-40mm-black-steel-tonneau-watch/",
+    "status": 200,
+    "elapsed_ms": 2569,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tonneau-40mm-black-steel-tonneau-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107856,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-tonneau-40mm-green-leather-tonneau-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-tonneau-40mm-green-leather-tonneau-watch/",
+    "status": 200,
+    "elapsed_ms": 2567,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-tonneau-40mm-green-leather-tonneau-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107826,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-vault-38mm-pearl-open-heart-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-vault-38mm-pearl-open-heart-watch/",
+    "status": 200,
+    "elapsed_ms": 2428,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-vault-38mm-pearl-open-heart-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107606,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-vault-40mm-rose-open-heart-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-vault-40mm-rose-open-heart-watch/",
+    "status": 200,
+    "elapsed_ms": 2610,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-vault-40mm-rose-open-heart-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107426,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-vault-41mm-graphite-open-heart-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-vault-41mm-graphite-open-heart-watch/",
+    "status": 200,
+    "elapsed_ms": 2605,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-vault-41mm-graphite-open-heart-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107579,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-vault-42mm-black-skeleton-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-vault-42mm-black-skeleton-watch/",
+    "status": 200,
+    "elapsed_ms": 2508,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-vault-42mm-black-skeleton-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107420,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-vault-42mm-blue-skeleton-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-vault-42mm-blue-skeleton-watch/",
+    "status": 200,
+    "elapsed_ms": 2498,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-vault-42mm-blue-skeleton-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107422,
+    "error": ""
+  },
+  "https://veltrixholding.com/product/royal-kinzy-vault-42mm-steel-skeleton-watch/": {
+    "url": "https://veltrixholding.com/product/royal-kinzy-vault-42mm-steel-skeleton-watch/",
+    "status": 200,
+    "elapsed_ms": 2666,
+    "final_url": "https://veltrixholding.com/product/royal-kinzy-vault-42mm-steel-skeleton-watch/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 107479,
+    "error": ""
+  },
+  "https://veltrixholding.com/return-refund-policy/": {
+    "url": "https://veltrixholding.com/return-refund-policy/",
+    "status": 200,
+    "elapsed_ms": 1947,
+    "final_url": "https://veltrixholding.com/return-refund-policy/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 38106,
+    "error": ""
+  },
+  "https://veltrixholding.com/shipping-policy/": {
+    "url": "https://veltrixholding.com/shipping-policy/",
+    "status": 200,
+    "elapsed_ms": 1839,
+    "final_url": "https://veltrixholding.com/shipping-policy/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 39115,
+    "error": ""
+  },
+  "https://veltrixholding.com/shop/": {
+    "url": "https://veltrixholding.com/shop/",
+    "status": 200,
+    "elapsed_ms": 2744,
+    "final_url": "https://veltrixholding.com/shop/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 111396,
+    "error": ""
+  },
+  "https://veltrixholding.com/terms-of-service/": {
+    "url": "https://veltrixholding.com/terms-of-service/",
+    "status": 200,
+    "elapsed_ms": 2124,
+    "final_url": "https://veltrixholding.com/terms-of-service/",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes_read": 39198,
+    "error": ""
+  }
+}

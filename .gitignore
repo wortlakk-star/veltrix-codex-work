@@ -1,0 +1,20 @@
+.DS_Store
+
+# Codex transfer exports can be very large and may include local chat history.
+codex-transfer/exports/
+*.tar.gz
+*.tar.gz.sha256
+
+# Local secrets or temporary auth files should never be committed.
+auth.json
+*.pem
+*.key
+*.env
+.env
+
+# Local runtime/cache files.
+__pycache__/
+*.pyc
+.tmp/
+tmp/
+
